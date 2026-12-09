@@ -1,0 +1,4 @@
+/config/conexion.php
+*.zip
+*.log
+.env
